@@ -1,0 +1,14 @@
+{
+  "Changes": [{
+    "Action": "UPSERT",
+    "ResourceRecordSet": {
+      "Name": "fixboard.effexd101.online",
+      "Type": "A",
+      "AliasTarget": {
+        "HostedZoneId": "Z35SXDOTRQ7X7K",
+        "DNSName": "k8s-fixboard-fixboard-1e64ddeb81-647032653.us-east-1.elb.amazonaws.com",
+        "EvaluateTargetHealth": false
+  	}
+	}
+  }]
+}
